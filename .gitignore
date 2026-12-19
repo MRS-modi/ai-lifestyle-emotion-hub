@@ -1,0 +1,17 @@
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw image directory (excluded in your share workflow)
+Human_Emotion_Project/Data/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.zip
+
+# Optional: uncomment if GitHub rejects large model/CSV files (>100 MB)
+# *.keras
+# *.pkl

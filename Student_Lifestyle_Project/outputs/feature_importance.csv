@@ -1,0 +1,15 @@
+,Importance
+num__CGPA,0.20510255607627348
+num__Physical_Activity,0.15663704023718933
+num__Study_Hours,0.1471767647413069
+num__Sleep_Duration,0.14514535782270213
+num__Social_Media_Hours,0.1359694088257124
+num__Stress_Level,0.07015568580422171
+num__Age,0.06514889679810934
+cat__Department_business,0.011203218961153876
+cat__Department_engineering,0.011035864718250944
+cat__Department_medical,0.011017044444069006
+cat__Department_science,0.010570423943807285
+cat__Department_arts,0.010419834697861232
+cat__Gender_female,0.010295325495551825
+cat__Gender_male,0.010122577433790785
